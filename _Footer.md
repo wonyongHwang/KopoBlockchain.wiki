@@ -24,7 +24,6 @@ conn = http.client.HTTPConnection("localhost:8099")
 headers = {
     '192.168.110.116': "8900",
     'cache-control': "no-cache",
-    'postman-token': "4ccb942f-444d-66d9-d042-818308b8dd0f"
     }
 
 conn.request("GET", "/block/generateBlock", headers=headers)
@@ -45,7 +44,6 @@ payload = "[\n    {\n        \"sender\": \"TemperatureSensor\",\n        \"amoun
 headers = {
     'content-type': "application/json;charset=utf-8",
     'cache-control': "no-cache",
-    'postman-token': "d6c4f1e3-a6c9-45f1-c241-9c188af00272"
     }
 
 conn.request("POST", "/block/newtx", payload, headers)
