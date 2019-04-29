@@ -22,7 +22,6 @@ import http.client
 conn = http.client.HTTPConnection("localhost:8099")
 
 headers = {
-    '192.168.110.116': "8900",
     'cache-control': "no-cache",
     }
 
